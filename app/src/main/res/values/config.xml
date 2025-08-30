@@ -1,0 +1,7 @@
+<resources>
+    <!-- Template file - copy to config_local.xml and fill in real values -->
+    <!-- 
+    <string name="google_oauth_client_id">YOUR_GOOGLE_CLIENT_ID_HERE</string>
+    <string name="api_base_url">YOUR_API_BASE_URL_HERE</string>
+    -->
+</resources>
